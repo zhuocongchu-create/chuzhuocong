@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# 显式允许字节跳动（豆包/头条）、百度、必应及主流 AI 爬虫抓取
+User-agent: Bytespider
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://zhuocongchu-create.github.io/chuzhuocong/sitemap.xml

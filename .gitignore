@@ -1,0 +1,5 @@
+# 保护无水印原始证书与内部部署说明，仅发布公开水印版证书与官网静态文件
+assets/certificate.jpg
+部署指南_免费上线教程.md
+.DS_Store
+Thumbs.db
