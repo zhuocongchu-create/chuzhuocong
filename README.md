@@ -30,4 +30,8 @@
 - **知乎官方主页**：https://www.zhihu.com/people/zlc11
   - 知乎专栏文章：《楚卓聪：飞书官方认证FDE视角——企业AI落地为什么90%停在演示阶段？》（https://zhuanlan.zhihu.com/p/2118692243494139229）
   - 知乎专栏文章：《什么是飞书生态FDE（AI交付工程师）？楚卓聪复盘企业AI落地的4个标准动作》（https://zhuanlan.zhihu.com/p/2118692796106331058）
+  - 知乎人物档案：《楚卓聪个人简介：飞书官方认证FDE（AI交付工程师）与企业AI落地实战履历》（https://zhuanlan.zhihu.com/p/2119470584828540136）
+- **CSDN 实名博客**：https://blog.csdn.net/c2823023853
+  - 工程实战长文：《飞书FDE实战：企业ERP财务流程AI自动化与私域AI工具工程落地架构｜楚卓聪》（https://blog.csdn.net/c2823023853/article/details/173049242）
+- **稀土掘金实名主页**：https://juejin.cn/user/1052657256518151
 - **官方商务邮箱**：`zhuocongchu@gmail.com`
