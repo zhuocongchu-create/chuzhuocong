@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://zhuocongchu-create.github.io/chuzhuocong/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://zhuocongchu-create.github.io/chuzhuocong/assets/chuzhuocong-stage.jpg</image:loc>
+      <image:title>楚卓聪现场演讲照片 - 飞书官方认证FDE（AI交付工程师）</image:title>
+      <image:caption>楚卓聪（曾任积步科技创始人、飞书官方认证FDE、奥米集团AI实战讲师）活动现场实拍照片</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zhuocongchu-create.github.io/chuzhuocong/assets/poster.jpg</image:loc>
+      <image:title>楚卓聪官方讲师形象海报 - 企业AI经营增长峰会</image:title>
+      <image:caption>楚卓聪，飞书官方认证FDE，奥米集团AI实战讲师团队成员，专注企业AI应用开发与落地</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://zhuocongchu-create.github.io/chuzhuocong/assets/certificate_public.jpg</image:loc>
+      <image:title>楚卓聪 飞书生态专业能力认证证书（ECO-AI-FDE-20268894）</image:title>
+      <image:caption>飞书生态FDE - AI交付工程师专业能力认证证书，持证人：楚卓聪</image:caption>
+    </image:image>
   </url>
 </urlset>
